@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color:#F8F7FF;
+    text-align: center;
+    color:#003459;
+    font-family: 'Roboto', serif;
+    margin:0;
+    padding: 6px 20px 6px 170px;
+    min-height: 100h;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1,
+header p,
+footer p {
+    margin: 4p 0;
+}
+
+.drawer{
+    display:none;
+}
+
+
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #0f5257;
+    color: #f8f8f8;
+    border-right: 4px solid #550c18;
+    padding: 24px 14px;
+    text-align:left;
+}
+
+aside h2 {
+    margin: 0 0 12px;
+}
+
+aside a {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: #f8f8f8;;
+    font-weight: none;
+    text-decoration: none;
+}
+
+aside a:hover{
+    background-color:#550c18;
+    color:#F8F7FF;
+}
+
+main {
+    position: relative;
+    width: 460px;
+    height: 260px;
+    margin: 170px auto;
+}
