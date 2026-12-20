@@ -16,7 +16,19 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
+
+    background-image: url("bg.jpg");
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
+
+header {
+    background-color: rgba(243, 176, 176, 0.4);
+    border-radius: 25px;
+    width: 600px;
+}
+
 
 header h1,
 header p,
@@ -183,5 +195,30 @@ figcaption {
 }
 #left-drawer:hover{
     transform: translateX(-165px);
+    transition: transform .4s ease;
+}
+
+#right-drawer{
+    top: 25px;
+    right: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 30px;
+    padding-right: 32px;
+}
+#right-drawer:hover{
+    transform: translateX(165px);
+    transition: transform .4s ease;
+}
+#bottom-drawer{
+    bottom: -24px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-top: 30px;
+}
+
+#bottom-drawer:hover{
+    transform: translateY(135px);
     transition: transform .4s ease;
 }
